@@ -1,0 +1,10 @@
+# 运行时配置（含个人路径与链接）
+ytdlp_gui_config.json
+
+# Python
+__pycache__/
+*.pyc
+
+# 下载中间文件
+*.part
+*.ytdl

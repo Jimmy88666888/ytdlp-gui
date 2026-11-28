@@ -1,0 +1,11 @@
+{
+  "dir": "D:\\Videos",
+  "preset": "最高画质（视频+音频自动合并）",
+  "filename": "%(title).120s [%(id)s].%(ext)s",
+  "sub": false,
+  "thumb": false,
+  "playlist": false,
+  "browser": "不使用浏览器 Cookie",
+  "extra": "",
+  "urls": ""
+}
